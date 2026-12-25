@@ -1,0 +1,89 @@
+body {
+  background-color: rgba(218, 211, 233, 0.957);
+}
+header {
+  display: flex;
+  align-items: stretch;
+  background-color: rgb(127, 94, 199);
+  color: aliceblue;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 1.8rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-inline: 16px;
+}
+
+header nav {
+  display: flex;
+  align-items: stretch;
+  margin-inline: 17px;
+}
+
+ul {
+  display: flex;
+  align-items: stretch;
+  list-style-type: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+ul li {
+  display: flex;
+}
+
+ul a {
+  display: flex;
+  align-items: center;
+  padding-inline: 14px;
+  text-decoration: none;
+  color: aliceblue;
+}
+
+ul a:hover {
+  background-color: azure;
+  color: rgb(68, 34, 142);
+}
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80vh;
+}
+main img {
+  align-self: flex-end;
+  width: 700px;
+  margin-block-start: 50px;
+}
+.par,
+.par2 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-block: 0;
+}
+.par3 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+button a {
+  font-size: 1.4rem;
+  color: aliceblue;
+  text-decoration: none;
+}
+button {
+  background-color: rgb(68, 34, 142);
+  margin-inline: 40px;
+  padding: 12px 30px;
+  border-radius: 20px;
+}
+button a::after {
+  content: " →";
+}
+button:hover {
+  background-color: rgb(90, 61, 151);
+}
